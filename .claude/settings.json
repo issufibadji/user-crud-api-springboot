@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(echo $env:JAVA_HOME)",
+      "Read(//c/Program Files/Java/**)",
+      "PowerShell($env:JAVA_HOME = \"C:\\\\Program Files\\\\Java\\\\jdk-26\"; Write-Host \"JAVA_HOME = $env:JAVA_HOME\"; & \"C:\\\\Dev\\\\DevWeb\\\\cadastro-usuario\\\\mvnw.cmd\" spring-boot:run)",
+      "PowerShell($env:JAVA_HOME = \"C:\\\\Program Files\\\\Java\\\\jdk-26\"; & \"C:\\\\Dev\\\\DevWeb\\\\cadastro-usuario\\\\mvnw.cmd\" clean spring-boot:run)"
+    ]
+  }
+}
